@@ -46,7 +46,9 @@ Open to collaborations, open source contributions, and straightforward conversat
 ## 🔭 Current Focus
 
 - **[Urdustani](https://urdustani.com)** — a kids' Urdu learning platform (Next.js / Supabase PWA) with structured Sabak lessons, Marhala levels, XP, streaks, and leaderboards, plus a Next.js admin dashboard for managing curriculum, users, and game rewards
-- Going deeper on **NestJS**, real-time systems with **WebSockets / Redis**, and AI-assisted learning products
+- Going deeper on **AI Engineering** — designing and shipping LLM-powered products, RAG pipelines, and autonomous AI agents that solve real problems, not demos
+- Advancing in **System Design** — distributed, event-driven architectures, messaging, and caching strategies built for scale and reliability
+- Strengthening **DevOps** practice — containerised workloads, Kubernetes, CI/CD, and cloud infrastructure that is observable, secure, and cost-aware
 - Open to **full-time full-stack roles** and interesting collaborations
 
 ---
@@ -80,9 +82,6 @@ Open to collaborations, open source contributions, and straightforward conversat
 | **[Urdustani](https://urdustani.com)** · [Admin dashboard](https://github.com/adibahbab4108/karar--urdustanii-admin) | Kids' Urdu learning platform — Sabak lessons, Marhala levels, XP, streaks & leaderboards, with an admin panel for curriculum (phrases, quizzes, dialogues, minigames), users & game rewards | Next.js, React 19, TypeScript, Supabase, Redux Toolkit Query, Tailwind CSS |
 | **[BondhuChol — Tour Management](https://github.com/adibahbab4108/BondhuChol-Tour-Management-Backend)** | Tour booking platform backend — tours, bookings, payments-ready flow, invoice/ticket PDFs, Google OAuth & RBAC | Node.js, Express, MongoDB, Redis, JWT, Passport, Cloudinary, PDFKit |
 | **[Niramoy — Healthcare Management](https://github.com/adibahbab4108/Niramoy-healthcare-management-backend)** | Healthcare management system backend in TypeScript | TypeScript, Node.js |
-| **[AI Learning Coach](https://github.com/adibahbab4108/ai_learning_coach)** | AI-assisted learning coach built with Next.js | Next.js, TypeScript |
-| **[Digital Wallet System](https://github.com/adibahbab4108/digital-wallet-system)** | Digital wallet with a dedicated [frontend](https://github.com/adibahbab4108/digital-wallet-system-frontend), role-based access and admin flows | TypeScript, Node.js, React |
-| **[Employee Management System](https://github.com/adibahbab4108/employee-management-system)** | Employees post workflow updates, HR monitors work & processes pay, admins manage HR/employees and approve salaries | JavaScript, React, Node.js |
 
 ---
 
@@ -135,6 +134,8 @@ Open to collaborations, open source contributions, and straightforward conversat
 ![PDFKit](https://img.shields.io/badge/PDFKit-333333?style=for-the-badge&logo=pdf&logoColor=white)
 ![Nodemailer](https://img.shields.io/badge/Nodemailer-009688?style=for-the-badge&logo=maildotru&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![PostHog](https://img.shields.io/badge/PostHog-000000?style=for-the-badge&logo=posthog&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
 ![SSLCommerz](https://img.shields.io/badge/SSLCommerz-0A84FF?style=for-the-badge&logoColor=white)
 
@@ -147,6 +148,7 @@ Open to collaborations, open source contributions, and straightforward conversat
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![VPS](https://img.shields.io/badge/VPS-232F3E?style=for-the-badge)
 
 ---
 
@@ -169,6 +171,7 @@ Open to collaborations, open source contributions, and straightforward conversat
 
 ### 🤖 AI Engineering
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-412991?style=for-the-badge)
