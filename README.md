@@ -19,7 +19,7 @@
 <p align="center">Minimalist by design, maximalist by impact.</p>
 
 <div align="center">
-  <img src="https://github.com/adibahbab4108/adibahbab4108/blob/main/image.png?raw=true" width="100%"/>
+  <img src="https://github.com/adibahbab4108/adibahbab4108/blob/main/cover-latest.png?raw=true" width="100%"/>
 </div>
 
 ---
