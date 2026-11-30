@@ -12,6 +12,7 @@
   <a href="https://github.com/adibahbab4108">
     <img alt="Profile views" src="https://komarev.com/ghpvc/?username=adibahbab4108&color=3F839A&style=flat-square" />
   </a>
+  <img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-Yes-3F839A?style=flat-square" />
 </p>
 
 <!-- TAGLINE + INTRO -->
@@ -19,33 +20,38 @@
 <p align="center">Minimalist by design, maximalist by impact.</p>
 
 <div align="center">
-  <img src="https://github.com/adibahbab4108/adibahbab4108/blob/main/cover-latest.png?raw=true" width="100%"/>
+  <img src="https://github.com/adibahbab4108/adibahbab4108/blob/main/image.png?raw=true" width="100%"/>
 </div>
 
 ---
 
 ## 🌌 About Me
 
-**B.Sc** in Computer Science & Engineering from International Islamic University Chittagong.
+**B.Sc** in Computer Science & Engineering from International Islamic University Chittagong, based in Chittagong, Bangladesh.
 
-Full-Stack Developer working across the JavaScript ecosystem — from polished frontend
-interfaces to scalable backend systems.
+Full-Stack Developer working across the JavaScript ecosystem — from polished frontend interfaces to scalable backend systems.
 
-Currently open to full-time opportunities and actively exploring deeper patterns in
-distributed systems, real-time architecture, and modern deployment workflows.
+Currently open to full-time opportunities and actively exploring deeper patterns in distributed systems, real-time architecture, and modern deployment workflows.
 
 - Building with **React, Next.js, TypeScript** on the frontend
-- **Node.js, Express.js, REST APIs, and scalable modular architectures**  on the backend
+- **Node.js, Express.js, NestJS, REST APIs, and scalable modular architectures** on the backend
 - Working with **PostgreSQL, MongoDB, Redis, leveraging Prisma and Mongoose** for efficient data modeling
 - Implementing secure authentication with **JWT, role-based access control (RBAC), and third-party API integrations**
 - Managing deployment and infrastructure using **Docker, Dokploy, Hostinger VPS, and Vercel, with Cloudflare for DNS, security, caching, and Turnstile CAPTCHA protection**
 
-Open to collaborations, open source contributions, and straightforward conversations
-about building things that actually work.
+Open to collaborations, open source contributions, and straightforward conversations about building things that actually work.
 
 ---
 
-## 🔗 Connect with Me  
+## 🔭 Current Focus
+
+- **[Urdustani](https://urdustani.com)** — a kids' Urdu learning platform (Next.js / Supabase PWA) with structured Sabak lessons, Marhala levels, XP, streaks, and leaderboards, plus a Next.js admin dashboard for managing curriculum, users, and game rewards
+- Going deeper on **NestJS**, real-time systems with **WebSockets / Redis**, and AI-assisted learning products
+- Open to **full-time full-stack roles** and interesting collaborations
+
+---
+
+## 🔗 Connect with Me
 
 <div align="center">
   <a href="mailto:adib.ahbab00@gmail.com">
@@ -67,9 +73,22 @@ about building things that actually work.
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[Urdustani](https://urdustani.com)** · [Admin dashboard](https://github.com/adibahbab4108/karar--urdustanii-admin) | Kids' Urdu learning platform — Sabak lessons, Marhala levels, XP, streaks & leaderboards, with an admin panel for curriculum (phrases, quizzes, dialogues, minigames), users & game rewards | Next.js, React 19, TypeScript, Supabase, Redux Toolkit Query, Tailwind CSS |
+| **[BondhuChol — Tour Management](https://github.com/adibahbab4108/BondhuChol-Tour-Management-Backend)** | Tour booking platform backend — tours, bookings, payments-ready flow, invoice/ticket PDFs, Google OAuth & RBAC | Node.js, Express, MongoDB, Redis, JWT, Passport, Cloudinary, PDFKit |
+| **[Niramoy — Healthcare Management](https://github.com/adibahbab4108/Niramoy-healthcare-management-backend)** | Healthcare management system backend in TypeScript | TypeScript, Node.js |
+| **[AI Learning Coach](https://github.com/adibahbab4108/ai_learning_coach)** | AI-assisted learning coach built with Next.js | Next.js, TypeScript |
+| **[Digital Wallet System](https://github.com/adibahbab4108/digital-wallet-system)** | Digital wallet with a dedicated [frontend](https://github.com/adibahbab4108/digital-wallet-system-frontend), role-based access and admin flows | TypeScript, Node.js, React |
+| **[Employee Management System](https://github.com/adibahbab4108/employee-management-system)** | Employees post workflow updates, HR monitors work & processes pay, admins manage HR/employees and approve salaries | JavaScript, React, Node.js |
+
+---
+
 ## 🛠️ Tech Stack
 
-### 💻 Frontend Development  
+### 💻 Frontend Development
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -83,29 +102,35 @@ about building things that actually work.
 
 ---
 
-### ⚙️ Backend Development  
+### ⚙️ Backend Development
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![RESTful API](https://img.shields.io/badge/RESTful%20API-005571?style=for-the-badge&logo=api&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
 ---
 
-### 🗄️ Databases & ORMs  
+### 🗄️ Databases & ORMs
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Mongoose](https://img.shields.io/badge/Mongoose-800000?style=for-the-badge&logo=mongoose&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ---
 
-### 🧰 Tools & Utilities  
+### 🧰 Tools & Utilities
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VSCode-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![OAuth 2.0](https://img.shields.io/badge/OAuth%202.0-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Passport.js](https://img.shields.io/badge/Passport.js-34A853?style=for-the-badge&logo=passport&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
@@ -118,15 +143,29 @@ about building things that actually work.
 
 ---
 
-### 🧠 Languages  
+### 🧠 Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ---
 
-## 🏆 Coding Profiles  
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adibahbab4108&show_icons=true&theme=tokyonight&hide_border=true" alt="Adib's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adibahbab4108&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=adibahbab4108&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+---
+
+## 🏆 Coding Profiles
 
 <div align="center">
   <a href="https://codeforces.com/profile/Adib51">
